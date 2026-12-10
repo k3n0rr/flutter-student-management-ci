@@ -47,6 +47,7 @@ jobs:
       - name: Build classroom debug APK
         run: >-
           flutter build apk --debug
+          --android-skip-build-dependency-validation
           --dart-define=API_BASE_URL=http://10.0.2
 
       - name: Upload APK
